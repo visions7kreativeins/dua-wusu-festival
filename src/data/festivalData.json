@@ -66,12 +66,15 @@
     }
   ],
 
-  "galleryPreview": [
-    { "image": "/images/gallery/dancers.jpg", "alt": "Traditional Abisa dancers", "category": "Dance" },
-    { "image": "/images/gallery/boxing.jpg", "alt": "Boxing Challenge action", "category": "Sports" },
-    { "image": "/images/gallery/regatta.jpg", "alt": "Coastal regatta parade", "category": "Cultural" },
-    { "image": "/images/gallery/music.jpg", "alt": "Highlife band performance", "category": "Music" }
-  ],
+  "gallery": {
+  "previewImages": [
+    "/images/gallery1.jpg",
+    "/images/gallery2.jpg",
+    "/images/gallery3.jpg",
+    "/images/gallery4.jpg"
+  ]
+},
+
 
   "sponsors": [
     {
