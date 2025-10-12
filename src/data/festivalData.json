@@ -1,0 +1,122 @@
+{
+  "hero": {
+    "title": "West Life Heritage Jam Splash 2025 (Dua Wusu)",
+    "tagline": "Celebrating Iconic Legends of the Western Region in Diversity",
+    "video": "/videos/hero.mp4",
+    "primaryCtaText": "Watch Highlights",
+    "primaryCtaLink": "/gallery",
+    "secondaryCtaText": "Meet the Legends",
+    "secondaryCtaLink": "/legends"
+  },
+
+  "intro": {
+    "heading": "A Celebration of Western Heritage",
+    "paragraph": "The West Life Heritage Jam Splash is an annual cultural and musical celebration organised by Savita House in collaboration with the Western Regional Coordinating Council, Ghana Tourism Authority and the Centre for National Culture. The festival honours creative legends and promotes unity, pride, and development through art, sports, and cultural expression.",
+    "backgroundMotif": "/images/patterns/adinkra-bg.png"
+  },
+
+  "legends": [
+    {
+      "slug": "gyedu-blay-ambolley",
+      "name": "Gyedu-Blay Ambolley",
+      "industry": "Music",
+      "portrait": "/images/legends/ambolley.jpg",
+      "shortBio": "Sekondi-born highlife musician and originator of the Simigwa genre blending jazz, funk and rap rhythms."
+    },
+    {
+      "slug": "ck-mann",
+      "name": "C.K. Mann",
+      "industry": "Music",
+      "portrait": "/images/legends/ckmann.jpg",
+      "shortBio": "Highlife icon from Takoradi celebrated for pioneering the Osode rhythm inspired by coastal fisherfolk."
+    },
+    {
+      "slug": "azumah-nelson",
+      "name": "Azumah Nelson",
+      "industry": "Sports",
+      "portrait": "/images/legends/azumah.jpg",
+      "shortBio": "Ghana’s boxing legend and national hero representing excellence and determination on the global stage."
+    }
+  ],
+
+  "events": [
+    {
+      "id": 1,
+      "title": "Arts Competition (Senior High Schools)",
+      "date": "5 December 2025",
+      "venue": "Youth Centre, Takoradi",
+      "description": "A creative arts contest for senior high schools showcasing artistic interpretations of Western legends.",
+      "category": "Arts"
+    },
+    {
+      "id": 2,
+      "title": "Abisa Dance Contest (Inter-Chiefdoms)",
+      "date": "8–13 December 2025",
+      "venue": "Sekondi Methodist Park",
+      "description": "Traditional dance competition celebrating the rich Abisa heritage and rhythmic culture of the region.",
+      "category": "Cultural"
+    },
+    {
+      "id": 3,
+      "title": "Boxing Challenge",
+      "date": "20 December 2025",
+      "venue": "Essipon Sports Stadium",
+      "description": "A night of thrilling bouts honouring the Western Region’s sports icons and rising champions.",
+      "category": "Sports"
+    }
+  ],
+
+  "galleryPreview": [
+    { "image": "/images/gallery/dancers.jpg", "alt": "Traditional Abisa dancers", "category": "Dance" },
+    { "image": "/images/gallery/boxing.jpg", "alt": "Boxing Challenge action", "category": "Sports" },
+    { "image": "/images/gallery/regatta.jpg", "alt": "Coastal regatta parade", "category": "Cultural" },
+    { "image": "/images/gallery/music.jpg", "alt": "Highlife band performance", "category": "Music" }
+  ],
+
+  "sponsors": [
+    {
+      "name": "Western Regional Coordinating Council (WRCC)",
+      "logo": "/images/partners/wrcc.png",
+      "website": "https://www.ghanadistricts.gov.gh"
+    },
+    {
+      "name": "Centre for National Culture (CNC)",
+      "logo": "/images/partners/cnc.png",
+      "website": "#"
+    },
+    {
+      "name": "Ghana Tourism Authority (GTA)",
+      "logo": "/images/partners/gta.png",
+      "website": "https://visitghana.com"
+    },
+    {
+      "name": "Savita House",
+      "logo": "/images/partners/savita.png",
+      "website": "#"
+    }
+  ],
+
+  "cta": {
+    "heading": "Join the Celebration — December 2025",
+    "subtext": "Experience music, art, dance and heritage that define the Western Region.",
+    "actionText": "Stay Updated",
+    "actionLink": "#"
+  },
+
+  "footer": {
+    "about": "Savita House in partnership with the Western Regional Coordinating Council, Ghana Tourism Authority and the Centre for National Culture presents the West Life Heritage Jam Splash — a tribute to the legends and cultural spirit of the Western Region of Ghana.",
+    "links": [
+      { "name": "About", "url": "/about" },
+      { "name": "Events", "url": "/events" },
+      { "name": "Legends", "url": "/legends" },
+      { "name": "Gallery", "url": "/gallery" },
+      { "name": "Sponsors", "url": "/sponsors" }
+    ],
+    "socials": [
+      { "name": "Facebook", "url": "#" },
+      { "name": "Instagram", "url": "#" },
+      { "name": "YouTube", "url": "#" }
+    ],
+    "copyright": "© 2025 West Life Heritage Jam Splash Festival"
+  }
+}
