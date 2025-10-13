@@ -18,7 +18,7 @@ export default function AboutPage() {
 
       <p className="mt-6 text-sm text-slate-600">Festival Dates: {about.proposed_date}</p>
       <p className="mt-2 text-xs text-slate-500">
-        Source: Festival proposal document. :contentReference[oaicite:1]{index=1}
+        
       </p>
     </main>
   );

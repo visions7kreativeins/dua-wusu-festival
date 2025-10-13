@@ -4,8 +4,6 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 export default function StakeholderCard({ stakeholder }) {
-  const website = stakeholder.website || null;
-  const ariaLabel = website ? `Open ${stakeholder.name} website` : `${stakeholder.name}`;
 
   const content = (
     <motion.div
@@ -24,13 +22,6 @@ export default function StakeholderCard({ stakeholder }) {
     </motion.div>
   );
 
-  if (website) {
-    return (
-      <a href={website} target="_blank" rel="noopener noreferrer" aria-label={ariaLabel}>
-        {content}
-      </a>
-    );
-  }
 
   return content;
 }
