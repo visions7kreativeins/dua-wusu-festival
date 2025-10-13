@@ -1,0 +1,13 @@
+{
+  "slug": "arts-competition-shs",
+  "title": "Arts Competition (SHS)",
+  "description": "Targeted at SHS students (visual arts) to compete in artistic representation of our heroes across the Region.",
+  "date": "5 December, 2025",
+  "venue": "Youth Centre",
+  "images": [
+    "/images/events/arts1.jpg",
+    "/images/events/arts2.jpg",
+    "/images/events/arts3.jpg"
+  ],
+  "related_legends": ["Gyedu-Blay Ambolley", "Paapa Yankson", "A.B. Crentsil"]
+}

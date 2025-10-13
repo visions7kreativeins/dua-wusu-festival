@@ -1,0 +1,157 @@
+{
+  "legends": [
+    {
+      "slug": "nana-kobina-nketiah-iv",
+      "name": "Nana Kobina Nketiah IV",
+      "industry": "Leadership",
+      "bio": "A highly respected traditional leader of Essikado traditional Area and a fierce nationalist who played a crucial role in the struggle for independence from British rule. Famous for his cessation of Empire Day celebrations in his traditional area in 1947. Was also a key pillar in the Positive Action campaign led by Kwame Nkrumah. Nana remain a close friend to George Padmore and WEB Du Bois all of whom detest colonial powers..",
+      "achievements": "Key pillar in the Positive Action campaign led by Kwame Nkrumah; friend to George Padmore and W.E.B. Du Bois.",
+      "portrait": "/images/legends/nana-kobina.jpg",
+      "images": [
+        "/images/legends/nana-kobina/1.jpg",
+        "/images/legends/nana-kobina/2.jpg",
+        "/images/legends/nana-kobina/3.jpg",
+        "/images/legends/nana-kobina/4.jpg"
+      ],
+      "industry_group": "Culture"
+    },
+    {
+      "slug": "gyedu-blay-ambolley",
+      "name": "Gyedu-Blay Ambolley",
+      "industry": "Music",
+      "bio": "Born in 1947 in Sekondi, is a highlife musician, composer, and producer. He is widely credited with ‘Simigwa’ musical genre, an innovative fusion of highlife, jazz, funk and rap. Ambolley is considered the first Ghanaian artist to formally incorporate rap into his music. With a career spanning decade and over two dozen albums, he has received numerous Lifetime Achievement Awards for his significant contribution to African music..",
+      "achievements": "Decades-long career, many albums, Lifetime Achievement awards.",
+      "portrait": "/images/legends/ambolley.jpg",
+      "images": [
+        "/images/legends/ambolley/1.jpg",
+        "/images/legends/ambolley/2.jpg",
+        "/images/legends/ambolley/3.jpg",
+        "/images/legends/ambolley/4.jpg"
+      ],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "eddie-blay",
+      "name": "Eddie Blay",
+      "industry": "Sports",
+      "bio": "A boxer from the soil who won a bronze medal in light welterweight category at 1964 Olympics. He was a 2-time Commonwealth Games champion in 1962 and 1966. Was born in 1937 and died 2006..",
+      "achievements": "Olympic and Commonwealth medals.",
+      "portrait": "/images/legends/eddie-blay.jpg",
+      "images": [
+        "/images/legends/eddie-blay/1.jpg",
+        "/images/legends/eddie-blay/2.jpg"
+      ],
+      "industry_group": "Sports"
+    },
+    {
+      "slug": "paa-grant",
+      "name": "Paa Grant",
+      "industry": "Statesman",
+      "bio": "A highly successful timber merchant who started his own company, George Grant & Company in 1896. He grew his business into a prominent international enterprise, exporting mahogany and other timber products around the world. Known as the Merchant Prince of Gold Coast. Bankrolled the first political party in Africa, UGCC in 1947, a decision that ultimately led to the Independence of Ghana.",
+      "achievements": "Merchant Prince of Gold Coast; Financier of UGCC.",
+      "portrait": "/images/legends/paa-grant.jpg",
+      "images": ["/images/legends/paa-grant/1.jpg"],
+      "industry_group": "Culture"
+    },
+    {
+      "slug": "kofi-windsor-abbrey",
+      "name": "Kofi Windsor Abbrey",
+      "industry": "Sports",
+      "bio": "A former Ghanaian footballer and coach. Known for his skills as a winger, he played for top clubs like Eleven Wise, Hearts of Oak & Asante Kotoko. Was a member of the Black stars squad that won the 1982 Africa Cup of Nations. After his playing career, he became a youth development coach.",
+      "achievements": "1982 AFCON winner; later youth development coach.",
+      "portrait": "/images/legends/kofi-windsor.jpg",
+      "images": ["/images/legends/kofi-windsor/1.jpg"],
+      "industry_group": "Sports"
+    },
+    {
+      "slug": "kwaw-ansah",
+      "name": "Kwaw Ansah",
+      "industry": "Creative Artist",
+      "bio": "Born in 1941, is a renowned filmmaker, writer and director. A staunch advocate for African cinema, also known for creating films that explore social issues and cultural identity. Uncle Ansah also founded he Bisa Abrewa Museum in Sekondi, which is dedicated to preserving African culture and history.",
+      "achievements": "Pioneering filmmaker and cultural preservationist.",
+      "portrait": "/images/legends/kwaw-ansah.jpg",
+      "images": ["/images/legends/kwaw-ansah/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "paapa-yankson",
+      "name": "Paapa Yankson",
+      "industry": "Music",
+      "bio": "Born Benjamin Paapa Kofi Yankson (June, 1944 – July, 2017), was a celebrated highlife singer, songwriter and producer. His career spanned several decades with over two dozen albums crystalizing him as a legend in the highlife genre. In recognition of his musical legacy, Paapa Yankson received several honours, including the Grand Medal of Ghana in 2006.",
+      "achievements": "Grand Medal of Ghana (2006) and multiple lifetime honours.",
+      "portrait": "/images/legends/paapa-yankson.jpg",
+      "images": ["/images/legends/paapa-yankson/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "ck-mann",
+      "name": "CK Mann",
+      "industry": "Music",
+      "bio": "CCharles Kofi Amankwaa Mann (1936 - 2018), was a celebrated highlife musician, songwriter and producer. His career lasted well over four decades. His music style, called “Osode” was a modernized form of the traditional music fisherfolks. His iconic album, ‘Funky Highlife’ is a testament to this unique fusion. In 2006, he also received the Grand Medal of Ghana. Remembered as a highlife legend whose music continue to inspire artists and entertain fans.’.",
+      "achievements": "Decades-long musical influence; Grand Medal recipient.",
+      "portrait": "/images/legends/ckmann.jpg",
+      "images": ["/images/legends/ck-mann/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "jewel-ackah",
+      "name": "Jewel Ackah",
+      "industry": "Music",
+      "bio": "The ‘Prince of Highlife’ (1945 - 2018), was a highlife and gospel musician from western region. He has over 27 albums to his credit and was a key figure in popularizing gospel music in Ghana.",
+      "achievements": "Major influence in gospel and highlife music.",
+      "portrait": "/images/legends/jewel-ackah.jpg",
+      "images": ["/images/legends/jewel-ackah/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "a-b-crentsil",
+      "name": "A.B. Crentsil",
+      "industry": "Music",
+      "bio": "Born (1945 - 2022) in Prestea, was a legendary highlife musician. A founding member of the sweet talks band, he later forms his own band, the Ahenfo Band. He was celebrated for his lyrical prowess and hits like ‘Moses’ and ‘Atia’. His long and influential career was recognized with numerous awards, including the Fontomfrom Evergreen Awards..",
+      "achievements": "Hits like ‘Moses’ and ‘Atia’ and numerous awards.",
+      "portrait": "/images/legends/ab-crentsil.jpg",
+      "images": ["/images/legends/ab-crentsil/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "felicia-ewuraesi-abban",
+      "name": "Felicia Ewuraesi Abban",
+      "industry": "Photography",
+      "bio": "A pioneer photographer and the country’s first female photographer in the field. Apprentice at age 14 under her father in sekondi. Throughout her 50-year career, Abban broke barriers and achieved many firsts. She served as the first official photographer of Kwame Nkrumah and was a photojournalist for Guinea Press. First woman to be president of Ghana Union of Professional Photographers. Mentored many aspiring photographers. Lived 1936 – 2004.Pioneer photographer; Ghana's first female photographer. Apprentice at 14; worked as official photographer of Kwame Nkrumah. Lived 1936–2004.",
+      "achievements": "First woman president of Ghana Union of Professional Photographers.",
+      "portrait": "/images/legends/felicia-abban.jpg",
+      "images": ["/images/legends/felicia-abban/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "ebo-taylor",
+      "name": "Ebo Taylor",
+      "industry": "Music",
+      "bio": "Born in 1936, is a highly influential guitarist, composer and bandleader. A master of both highlife and afrobeat, he began his career in the 50s and later collaborated with Fela Kuti. His unique style blends traditional music with jazz, funk and afrobeat. His music has experienced a resurgence in international popularity in the 21st century. He is a living legend in African music.",
+      "achievements": "Global resurgence of his music in the 21st century.",
+      "portrait": "/images/legends/ebo-taylor.jpg",
+      "images": ["/images/legends/ebo-taylor/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "kofi-kinaata",
+      "name": "Kofi Kinaata",
+      "industry": "Music",
+      "bio": "Born in 1936, is a highly influential guitarist, composer and bandleader. A master of both highlife and afrobeat, he began his career in the 50s and later collaborated with Fela Kuti. His unique style blends traditional music with jazz, funk and afrobeat. His music has experienced a resurgence in international popularity in the 21st century. He is a living legend in African music.",
+      "achievements": "Multiple songwriter awards and goodwill ambassador for UN on migration.",
+      "portrait": "/images/legends/kofi-kinaata.jpg",
+      "images": ["/images/legends/kofi-kinaata/1.jpg"],
+      "industry_group": "Arts"
+    },
+    {
+      "slug": "hannah-cudjoe",
+      "name": "Hannah Cudjoe",
+      "industry": "Philanthropy",
+      "bio": "A nationalist and activist who was a key figure in the struggle for independence from British rule. Born in 1918, she became a prominent member of the CPP and close associate of Kwame Nkrumah. After independence in 1957, Hannah continued her activism, focusing on social issues and working to improve the lives of women and children. She died in 1986. ",
+      "achievements": "Advocate for social issues and women's/children's welfare.",
+      "portrait": "/images/legends/hannah-cudjoe.jpg",
+      "images": ["/images/legends/hannah-cudjoe/1.jpg"],
+      "industry_group": "Culture"
+    }
+  ]
+}

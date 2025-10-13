@@ -1,0 +1,9 @@
+{
+  "slug": "sekunde-boxing-challenge",
+  "title": "Sekunde Boxing Challenge",
+  "description": "Pugilistic competition honouring Eddie Blay and other boxing legends.",
+  "date": "25 December, 2025",
+  "venue": "Abisa Square, Sekondi",
+  "images": ["/images/events/boxing1.jpg"],
+  "related_legends": ["Eddie Blay"]
+}

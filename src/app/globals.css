@@ -1,11 +1,20 @@
 @import "tailwindcss";
 
+/* src/app/globals.css */
 @font-face {
-  font-family: 'Afronik';
-  src: url('/fonts/afronik.woff2') format('woff2');
-  font-display: swap;
+  font-family: 'afronik';
+  font-weight: normal;
+  font-style: normal;
+  src: url('/public/fonts/afronik.woff2') format('woff2');
+  display: swap;
 }
 
-body {
-  font-family: 'Poppins', sans-serif;
+
+
+/* ensure body fallback */
+/*:root {
+  --afronik: 'Afronik', sans-serif;
 }
+
+/* small helper */
+html { scroll-behavior: smooth; }

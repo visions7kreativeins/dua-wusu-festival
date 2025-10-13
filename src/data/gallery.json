@@ -1,0 +1,106 @@
+{
+  "title": "Rich Western Region Achievements",
+  "description": "A vibrant visual collection showcasing the cultural heritage, legends, arts, sports, and achievements of Ghana’s Western Region. Each image tells a story of unity, creativity, and pride during the Best of the West Festival 2025.",
+  "images": [
+    {
+      "id": 1,
+      "src": "/images/gallery/festival-opening.jpg",
+      "alt": "Festival opening parade in Sekondi with cultural dancers in traditional attire",
+      "category": "Ceremony",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/festival-opening.jpg"
+    },
+    {
+      "id": 2,
+      "src": "/images/gallery/heritage-drummers.jpg",
+      "alt": "Traditional drummers performing at the heritage stage",
+      "category": "Culture",
+      "orientation": "portrait",
+      "width": 300,
+      "height": 400,
+      "full": "/images/gallery/full/heritage-drummers.jpg"
+    },
+    {
+      "id": 3,
+      "src": "/images/gallery/art-competition.jpg",
+      "alt": "Students painting at the high school art competition",
+      "category": "Arts",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/art-competition.jpg"
+    },
+    {
+      "id": 4,
+      "src": "/images/gallery/arm-wrestling.jpg",
+      "alt": "Contestants locked in an arm-wrestling challenge",
+      "category": "Sports",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/arm-wrestling.jpg"
+    },
+    {
+      "id": 5,
+      "src": "/images/gallery/abisa-dance.jpg",
+      "alt": "Abisa traditional dancers in colorful costume performing during contest",
+      "category": "Dance",
+      "orientation": "portrait",
+      "width": 300,
+      "height": 400,
+      "full": "/images/gallery/full/abisa-dance.jpg"
+    },
+    {
+      "id": 6,
+      "src": "/images/gallery/regatta-contest.jpg",
+      "alt": "Canoe teams racing in the West-Coast Regatta",
+      "category": "Sports",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/regatta-contest.jpg"
+    },
+    {
+      "id": 7,
+      "src": "/images/gallery/night-of-honour.jpg",
+      "alt": "Night of Honour event with stage lighting and portrait unveiling",
+      "category": "Ceremony",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/night-of-honour.jpg"
+    },
+    {
+      "id": 8,
+      "src": "/images/gallery/boxing-challenge.jpg",
+      "alt": "Sekunde boxing challenge fighters in the ring under spotlights",
+      "category": "Sports",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/boxing-challenge.jpg"
+    },
+    {
+      "id": 9,
+      "src": "/images/gallery/heritage-games.jpg",
+      "alt": "Teams competing in traditional heritage games",
+      "category": "Games",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/heritage-games.jpg"
+    },
+    {
+      "id": 10,
+      "src": "/images/gallery/festival-crowd.jpg",
+      "alt": "Excited festival crowd waving Ghanaian flags at closing ceremony",
+      "category": "Community",
+      "orientation": "landscape",
+      "width": 300,
+      "height": 200,
+      "full": "/images/gallery/full/festival-crowd.jpg"
+    }
+  ]
+}

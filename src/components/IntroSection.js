@@ -1,4 +1,6 @@
 "use client";
+
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 export default function IntroSection({ data }) {
@@ -8,7 +10,7 @@ export default function IntroSection({ data }) {
       className="bg-[#FAF8F2] text-[#123C69] py-16 sm:py-24 px-6 sm:px-10"
     >
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
-        {/* Left Accent / Optional Image */}
+        {/* Left Accent */}
         <motion.div
           className="w-full md:w-1/2 flex justify-center md:justify-start"
           initial={{ opacity: 0, x: -40 }}
@@ -34,9 +36,16 @@ export default function IntroSection({ data }) {
           <h2 className="font-afronik text-2xl sm:text-3xl md:text-4xl text-[#123C69] mb-4">
             {data.heading}
           </h2>
-          <p className="font-poppins text-[#123C69]/90 text-sm sm:text-base leading-relaxed">
+          <p className="font-poppins text-[#123C69]/90 text-sm sm:text-base leading-relaxed mb-6">
             {data.paragraph}
           </p>
+
+          <Link
+            href="/about"
+            className="inline-block bg-[#C49B32] text-[#FAF8F2] px-6 py-2 rounded-full text-sm font-poppins hover:bg-[#E76F51] transition"
+          >
+            Learn More
+          </Link>
         </motion.div>
       </div>
     </section>

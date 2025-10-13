@@ -1,24 +1,21 @@
-/** @type {import('tailwindcss').Config} */
+// tailwind.config.js (extend)
 module.exports = {
-  content: [
-    "./app/**/*.{js,jsx}",
-    "./components/**/*.{js,jsx}",
-  ],
+  // ...content
   theme: {
     extend: {
-      colors: {
-        "royal-blue": "#123C69",
-        "palm-gold": "#C49B32",
-        "coral-flame": "#E76F51",
-        "palm-green": "#2E7D32",
-        "sand-ivory": "#F4EDE1",
-        "cocoa-brown": "#3B2314",
-      },
       fontFamily: {
-        afronik: ["Afronik", "sans-serif"],
-        poppins: ["Poppins", "sans-serif"],
+        afronik:["afronik,san-serif"], // afronik loaded via a link tag in _document.js
+        poppins: ["Poppins", "sans-serif"], // poppins loaded via next/font in MediaPreview.js
+        body: ["Poppins", "sans-serif"], // poppins loaded via next/font
+      },
+      colors: {
+        'royal-blue': '#123C69',
+        'palm-gold': '#C49B32',
+        'coral-flame': '#E76F51',
+        'palm-green': '#2E7D32',
+        'sand-ivory': '#FAF8F2',
+        'cocoa-brown': '#3C2F2F',
       },
     },
   },
-  plugins: [],
 };

@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "West Life Heritage Jam Splash 2025 (Dua Wusu)",
+    "title": "Dua Wusu Festival 2025",
     "tagline": "Celebrating Iconic Legends of the Western Region in Diversity",
     "video": "/videos/hero.mp4",
     "primaryCtaText": "Watch Highlights",
@@ -11,7 +11,7 @@
 
   "intro": {
     "heading": "A Celebration of Western Heritage",
-    "paragraph": "The West Life Heritage Jam Splash is an annual cultural and musical celebration organised by Savita House in collaboration with the Western Regional Coordinating Council, Ghana Tourism Authority and the Centre for National Culture. The festival honours creative legends and promotes unity, pride, and development through art, sports, and cultural expression.",
+    "paragraph": "The Dua Wusu Festival  is an annual cultural and musical celebration organised by Savita House in collaboration with the Western Regional Coordinating Council, Ghana Tourism Authority and the Centre for National Culture. The festival honours creative legends and promotes unity, pride, and development through art, sports, and cultural expression.",
     "backgroundMotif": "/images/patterns/adinkra-bg.png"
   },
 
@@ -91,6 +91,11 @@
       "name": "Ghana Tourism Authority (GTA)",
       "logo": "/images/partners/gta.png",
       "website": "https://visitghana.com"
+    },
+    {
+      "name": "National Sports Authority (NSA)",
+      "logo": "/images/partners/nsa.png",
+      "website": "https://nsa.gov.gh"
     },
     {
       "name": "Savita House",

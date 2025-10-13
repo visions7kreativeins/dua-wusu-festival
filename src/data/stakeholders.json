@@ -1,0 +1,79 @@
+{
+  "stakeholders": [
+    {
+      "name": "Western Regional Coordinating Council (WRCC)",
+      "slug": "wrcc",
+      "logo": "/images/stakeholders/wrcc.png",
+      "description": "The lead regional administrative body coordinating and supporting the Festival’s execution and logistics.",
+      "contact": {
+        "email": "info@wrcc.gov.gh",
+        "tel": "+233 (0)31 200 1234"
+      }
+    },
+    {
+      "name": "Centre for National Culture (CNC)",
+      "slug": "cnc",
+      "logo": "/images/stakeholders/cnc.png",
+      "description": "Cultural institution preserving and promoting Ghana’s intangible heritage through arts and performance.",
+      "contact": {
+        "email": "info@cnc.gov.gh",
+        "tel": "+233 (0)31 200 2345"
+      }
+    },
+    {
+      "name": "Ghana Tourism Authority (GTA)",
+      "slug": "gta",
+      "logo": "/images/stakeholders/gta.png",
+      "description": "Promotes Ghana as a premier tourism destination and supports cultural festivals that boost domestic travel.",
+      "contact": {
+        "email": "info@visitghana.com",
+        "tel": "+233 (0)30 268 2100"
+      }
+    },
+    {
+      "name": "National Sports Authority (NSA)",
+      "slug": "nsa",
+      "logo": "/images/stakeholders/nsa.png",
+      "description": "Government agency tasked with developing and promoting sports and athletic activities across Ghana.",
+      "contact": {
+        "email": "info@nsa.gov.gh"
+      }
+    },
+    {
+      "name": "Savita House",
+      "slug": "savita-house",
+      "logo": "/images/stakeholders/savita-house.png",
+      "description": "Event management and production firm providing venue setup, branding, and creative logistics for the Festival."
+    },
+    {
+      "name": "Savita Services",
+      "slug": "savita-services",
+      "logo": "/images/stakeholders/savita-services.png",
+      "description": "Technical and multimedia support company responsible for stage lighting and sound design."
+    },
+    {
+      "name": "Hills Legacy Multimedia",
+      "slug": "hills-legacy",
+      "logo": "/images/stakeholders/hills-legacy.png",
+      "description": "Media production partner providing photo and video coverage for all Festival events."
+    },
+    {
+      "name": "FEK Enterprise",
+      "slug": "fek-enterprise",
+      "logo": "/images/stakeholders/fek-enterprise.png",
+      "description": "Event logistics and equipment rental company serving the Festival’s ground operations."
+    },
+    {
+      "name": "Anchor-Bolt Group",
+      "slug": "anchor-bolt",
+      "logo": "/images/stakeholders/anchor-bolt.png",
+      "description": "Engineering and construction support partner handling temporary structures and safety installations."
+    },
+    {
+      "name": "Tumi Ansah Studios",
+      "slug": "tumi-ansah-studios",
+      "logo": "/images/stakeholders/tumi-ansah.png",
+      "description": "Creative studio leading the Festival’s design and digital media production."
+    }
+  ]
+}

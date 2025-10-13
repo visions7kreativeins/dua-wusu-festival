@@ -1,59 +1,43 @@
+// src/components/MediaPreview.js
 "use client";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 
 export default function MediaPreview({ data }) {
+  if (!data || !Array.isArray(data.previewImages) || data.previewImages.length === 0) {
+    return null;
+  }
+
   return (
-    <section
-      id="gallery"
-      className="bg-[#FAF8F2] text-[#123C69] py-16 sm:py-24 px-6 sm:px-10"
-    >
-      <div className="max-w-7xl mx-auto text-center">
-        <motion.h2
-          className="font-afronik text-3xl sm:text-4xl mb-8 text-[#123C69]"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-        >
-          Gallery Preview
-        </motion.h2>
+    <section id="gallery" className="bg-[#FAF8F2] text-[#123C69] py-16 sm:py-24 px-6 sm:px-10">
+      <div className="max-w-6xl mx-auto text-center">
+        <h2 className="font-afronik text-2xl sm:text-3xl mb-6">Festival Moments</h2>
+        <p className="font-poppins text-[#123C69]/80 max-w-2xl mx-auto text-sm sm:text-base mb-10">
+          Experience the energy, the rhythm, and the cultural heartbeat of the Western Region.
+        </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-10">
-          {data.previewImages.map((img, i) => (
-            <motion.div
-              key={i}
-              className="relative w-full h-48 sm:h-56 rounded-xl overflow-hidden"
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ delay: i * 0.15, duration: 0.7 }}
-              viewport={{ once: true }}
-            >
+          {data.previewImages.map((src, i) => (
+            <motion.div key={i} className="relative w-full h-48 sm:h-56 rounded-xl overflow-hidden" whileHover={{ scale: 1.03 }}>
               <Image
-                src={img}
+                src={src}
                 alt={`Gallery image ${i + 1}`}
                 fill
-                className="object-cover hover:scale-110 transition-transform duration-500"
+                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 25vw"
+                className="object-cover rounded-xl"
+                priority={i < 2} // preload first two thumbnails
+                loading={i < 2 ? "eager" : "lazy"}
               />
             </motion.div>
           ))}
         </div>
 
-        <motion.div
-          className="mt-10"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ delay: 0.5, duration: 0.8 }}
-          viewport={{ once: true }}
-        >
-          <Link
-            href="/gallery"
-            className="inline-block mt-6 text-[#FAF8F2] bg-[#123C69] font-poppins px-6 py-2 rounded-lg hover:bg-[#C49B32] transition"
-          >
-            View Full Gallery
+        <div className="mt-10">
+          <Link href="/gallery" className="inline-block font-poppins text-[#C49B32] hover:text-[#E76F51] text-sm transition">
+            View Full Gallery →
           </Link>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -1,46 +1,17 @@
-"use client";
-import { motion } from "framer-motion";
+// src/components/CTASection.js
+import Link from "next/link";
 
 export default function CTASection({ data }) {
+  if (!data) return null;
   return (
-    <section
-      id="cta"
-      className="bg-[#123C69] text-[#FAF8F2] py-20 px-6 sm:px-10 text-center"
-    >
-      <motion.h2
-        className="font-afronik text-3xl sm:text-4xl mb-4 text-[#C49B32]"
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-        viewport={{ once: true }}
-      >
-        {data.heading}
-      </motion.h2>
-
-      <motion.p
-        className="font-poppins text-[#FAF8F2]/90 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed"
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.2, duration: 0.8 }}
-        viewport={{ once: true }}
-      >
-        {data.subtext}
-      </motion.p>
-
-      <motion.div
-        className="mt-8"
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        transition={{ delay: 0.5, duration: 0.8 }}
-        viewport={{ once: true }}
-      >
-        <a
-          href="#"
-          className="inline-block bg-[#C49B32] text-[#123C69] font-poppins font-semibold px-8 py-3 rounded-lg hover:bg-[#E76F51] hover:text-[#FAF8F2] transition"
-        >
-          Stay Updated
-        </a>
-      </motion.div>
+    <section className="py-12 px-6 bg-[#E76F51] text-white text-center">
+      <div className="max-w-4xl mx-auto">
+        <h3 className="font-afronik text-2xl mb-2">{data.heading}</h3>
+        <p className="font-poppins mb-4">{data.subtext}</p>
+        <Link href={data.actionLink || "#"} className="inline-block bg-white text-[#E76F51] px-5 py-2 rounded-full font-poppins">
+          {data.actionText || "Stay Updated"}
+        </Link>
+      </div>
     </section>
   );
 }
