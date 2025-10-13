@@ -1,19 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Sankofa+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
 @import "tailwindcss";
 
-/* src/app/globals.css */
-@font-face {
-  font-family: 'afronik';
-  font-weight: normal;
-  font-style: normal;
-  src: url('/public/fonts/afronik.woff2') format('woff2');
-  display: swap;
+
+/* Custom global styles BELOW utilities */
+
+
+
+
+/* ---------------------------------------------------
+   FONT IMPORTS
+--------------------------------------------------- */
+
+
+/* ---------------------------------------------------
+   ROOT COLOR VARIABLES
+--------------------------------------------------- */
+:root {
+  --color-primary: #E03E36;   /* Vibrant red */
+  --color-accent: #FBB13C;    /* Bright gold */
+  --color-earth:  #8B5E3C;    /* Warm brown */
+  --color-sand:   #D9A066;    /* Sand tone */
+  --color-bg:     #fffaf5;
+  --color-text:   #1a1a1a;
 }
 
+.dark {
+  --color-bg:   #1a1a1a;
+  --color-text: #f7f7f7;
+}
 
+/* ---------------------------------------------------
+   GLOBAL ELEMENT STYLING
+--------------------------------------------------- */
+html, body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
 
-/* ensure body fallback */
-/*:root {
-  --afronik: 'Afronik', sans-serif;
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sankofa Display', cursive;
+  letter-spacing: 0.5px;
+}
+
+/* ---------------------------------------------------
+   BUTTON STYLES
+--------------------------------------------------- */
+.btn {
+  @apply inline-flex items-center justify-center font-semibold rounded-lg px-5 py-2 transition-transform duration-200 ease-in-out shadow;
+}
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(224, 62, 54, 0.3);
+}
+
+.btn-outline {
+  border: 2px solid var(--color-earth);
+  color: var(--color-earth);
+}
+.btn-outline:hover {
+  background-color: var(--color-earth);
+  color: #fff;
+}
+
+.btn-accent {
+  background-color: var(--color-accent);
+  color: #000;
+}
+.btn-accent:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------------------------------------------
+   CARD STYLES
+--------------------------------------------------- */
+.card {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px rgba(224, 62, 54, 0.25);
+}
+.dark .card {
+  background-color: #111;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
+}
+
+/* ---------------------------------------------------
+   SCROLLBAR UTILITIES
+--------------------------------------------------- */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ---------------------------------------------------
+   ACCESSIBILITY & MISC
+--------------------------------------------------- */
+a {
+  color: var(--color-primary);
+  transition: color 0.2s ease-in-out;
+}
+a:hover {
+  color: var(--color-accent);
+}
+
+img {
+  -webkit-user-select: none ;
+  user-select: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px dashed var(--color-accent);
+  outline-offset: 3px;
 }
 
 /* small helper */

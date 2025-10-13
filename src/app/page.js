@@ -3,6 +3,7 @@ import legendsData from "@/data/legends.json";
 import HeroCountdown from "@/components/HeroCountdown";
 import Carousel from "@/components/Carousel";
 import Link from "next/link";
+import Hero from "@/components/Hero";
 
 export const metadata = { title: "Home | Best of the West Festival 2025" };
 
@@ -13,21 +14,8 @@ export default function HomePage() {
   return (
     <main className="pt-20">
       {/* Hero */}
-      <header
-        className="relative h-[70vh] bg-cover bg-center"
-        style={{ backgroundImage: "url('/images/hero/hero-desktop.jpg')" }}
-      >
-        <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center text-white px-4">
-          <h1 className="text-4xl md:text-6xl font-bold">West-Life Heritage Jam Splash 2025</h1>
-          <p className="mt-2 text-lg">5 – 30 December 2025 • {about.subtitle}</p>
-          <Link
-            href="/legends"
-            className="mt-6 inline-block bg-[#E03E36] hover:scale-105 transition px-6 py-3 rounded shadow"
-          >
-            Meet the legends & events
-          </Link>
-        </div>
-      </header>
+      <Hero />
+
 
       <HeroCountdown targetDate="2025-12-05T00:00:00Z" />
 

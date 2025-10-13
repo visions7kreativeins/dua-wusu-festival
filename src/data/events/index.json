@@ -5,11 +5,9 @@
     "date_range": "5 – 10 December 2025",
     "venue": "Sekondi College Hall",
     "description": "A visual-arts challenge for Senior High Schools across the Western Region celebrating creative youth expression through painting, sculpture and mixed-media pieces inspired by heritage themes.",
-    "images": [
-      "/images/events/arts-competition-1.jpg",
-      "/images/events/arts-competition-2.jpg"
-    ],
-    "related_legends": ["Atta Kwami", "Esi Annan"]
+    "images": [ "/images/events/arts-competition-1.jpg", "/images/events/arts-competition-2.jpg" ],
+    "related_legends": [ "Atta Kwami", "Esi Annan" ],
+    "map_embed": "https://maps.google.com/maps?q=Sekondi%20College%20Hall&output=embed"
   },
   {
     "title": "Arm Wrestling Contest",
@@ -17,11 +15,9 @@
     "date_range": "11 – 13 December 2025",
     "venue": "Takoradi Jubilee Park",
     "description": "Regional strength-and-endurance contest highlighting Ghana’s growing arm-wrestling sport and encouraging youth fitness and discipline.",
-    "images": [
-      "/images/events/arm-wrestling-1.jpg",
-      "/images/events/arm-wrestling-2.jpg"
-    ],
-    "related_legends": ["Charles Osei-Asibey"]
+    "images": [ "/images/events/arm-wrestling-1.jpg", "/images/events/arm-wrestling-2.jpg" ],
+    "related_legends": [ "Charles Osei-Asibey" ],
+    "map_embed": "https://maps.google.com/maps?q=Takoradi%20Jubilee%20Park&output=embed"
   },
   {
     "title": "MPs Soccer Challenge",
@@ -29,11 +25,9 @@
     "date_range": "14 – 16 December 2025",
     "venue": "Essipong Sports Stadium",
     "description": "Members of Parliament, district executives, and community leaders unite on the football pitch to foster harmony and healthy competition.",
-    "images": [
-      "/images/events/mps-soccer-1.jpg",
-      "/images/events/mps-soccer-2.jpg"
-    ],
-    "related_legends": ["Abedi Pele", "George Alhassan"]
+    "images": [ "/images/events/mps-soccer-1.jpg", "/images/events/mps-soccer-2.jpg" ],
+    "related_legends": [ "Abedi Pele", "George Alhassan" ],
+    "map_embed": "https://maps.google.com/maps?q=Essipong%20Sports%20Stadium&output=embed"
   },
   {
     "title": "Abisa Dance Contest",
@@ -41,11 +35,9 @@
     "date_range": "17 December 2025",
     "venue": "Takoradi Cultural Centre",
     "description": "Traditional dance groups compete in colourful displays of Western-Region rhythm and choreography symbolizing unity and gratitude.",
-    "images": [
-      "/images/events/abisa-dance-1.jpg",
-      "/images/events/abisa-dance-2.jpg"
-    ],
-    "related_legends": ["Kinaata Dance Troupe"]
+    "images": [ "/images/events/abisa-dance-1.jpg", "/images/events/abisa-dance-2.jpg" ],
+    "related_legends": [ "Kinaata Dance Troupe" ],
+    "map_embed": "https://maps.google.com/maps?q=Takoradi%20Cultural%20Centre&output=embed"
   },
   {
     "title": "West-Coast Regatta Contest",
@@ -53,11 +45,9 @@
     "date_range": "18 December 2025",
     "venue": "Sekondi Beach Harbour",
     "description": "A thrilling coastal canoe race celebrating the region’s maritime spirit, seamanship and teamwork among fishing communities.",
-    "images": [
-      "/images/events/regatta-1.jpg",
-      "/images/events/regatta-2.jpg"
-    ],
-    "related_legends": ["Joseph Cudjoe"]
+    "images": [ "/images/events/regatta-1.jpg", "/images/events/regatta-2.jpg" ],
+    "related_legends": [ "Joseph Cudjoe" ],
+    "map_embed": "https://maps.google.com/maps?q=Sekondi%20Beach%20Harbour&output=embed"
   },
   {
     "title": "Heritage Games Challenge",
@@ -65,11 +55,9 @@
     "date_range": "19 December 2025",
     "venue": "Fijai Park",
     "description": "Traditional indigenous games such as ‘ampe’, ‘oware’, and ‘chaskele’ return to the spotlight to reconnect youth with cultural roots.",
-    "images": [
-      "/images/events/heritage-games-1.jpg",
-      "/images/events/heritage-games-2.jpg"
-    ],
-    "related_legends": ["Kojo Antwi"]
+    "images": [ "/images/events/heritage-games-1.jpg", "/images/events/heritage-games-2.jpg" ],
+    "related_legends": [ "Kojo Antwi" ],
+    "map_embed": "https://maps.google.com/maps?q=Fijai%20Park&output=embed"
   },
   {
     "title": "Sekunde Boxing Challenge",
@@ -77,11 +65,9 @@
     "date_range": "20 – 22 December 2025",
     "venue": "Sekondi Youth Centre",
     "description": "An inter-community boxing event honouring the Western Region’s proud contribution to Ghanaian boxing excellence.",
-    "images": [
-      "/images/events/boxing-1.jpg",
-      "/images/events/boxing-2.jpg"
-    ],
-    "related_legends": ["Azumah Nelson", "Ike Quartey"]
+    "images": [ "/images/events/boxing-1.jpg", "/images/events/boxing-2.jpg" ],
+    "related_legends": [ "Azumah Nelson", "Ike Quartey" ],
+    "map_embed": "https://maps.google.com/maps?q=Sekondi%20Youth%20Centre&output=embed"
   },
   {
     "title": "Night of Honour & Palmwine Music Rave",
@@ -89,10 +75,8 @@
     "date_range": "23 – 24 December 2025",
     "venue": "Takoradi Plaza Auditorium",
     "description": "A grand evening featuring the unveiling of heritage portraits and live palm-wine highlife music celebrating the legends of the Western Region.",
-    "images": [
-      "/images/events/night-of-honour-1.jpg",
-      "/images/events/night-of-honour-2.jpg"
-    ],
-    "related_legends": ["Gyedu-Blay Ambolley", "Kofi Ghanaba"]
+    "images": [ "/images/events/night-of-honour-1.jpg", "/images/events/night-of-honour-2.jpg" ],
+    "related_legends": [ "Gyedu-Blay Ambolley", "Kofi Ghanaba" ],
+    "map_embed": "https://maps.google.com/maps?q=Takoradi%20Plaza%20Auditorium&output=embed"
   }
 ]

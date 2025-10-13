@@ -1,21 +1,32 @@
-// tailwind.config.js (extend)
+/** @type {import('tailwindcss').Config} */
 module.exports = {
-  // ...content
+  darkMode: "class",
+  content: [
+    "./src/app/**/*.{js,jsx,ts,tsx}",
+    "./src/components/**/*.{js,jsx,ts,tsx}",
+    "./src/data/**/*.{js,json}",
+  ],
   theme: {
     extend: {
-      fontFamily: {
-        afronik:["afronik,san-serif"], // afronik loaded via a link tag in _document.js
-        poppins: ["Poppins", "sans-serif"], // poppins loaded via next/font in MediaPreview.js
-        body: ["Poppins", "sans-serif"], // poppins loaded via next/font
-      },
       colors: {
-        'royal-blue': '#123C69',
-        'palm-gold': '#C49B32',
-        'coral-flame': '#E76F51',
-        'palm-green': '#2E7D32',
-        'sand-ivory': '#FAF8F2',
-        'cocoa-brown': '#3C2F2F',
+        primary: "#E03E36", // Vibrant cultural red
+        accent: "#FBB13C",  // Golden yellow
+        earth: "#8B5E3C",   // Earth brown
+        sand: "#D9A066",    // Soft sand tone
+      },
+      fontFamily: {
+        display: ["'Sankofa Display'", "cursive"],
+        sans: ["Inter", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 4px 14px rgba(0,0,0,0.1)",
+        glow: "0 0 10px rgba(224, 62, 54, 0.3)",
+      },
+      borderRadius: {
+        xl: "1rem",
+        "2xl": "1.5rem",
       },
     },
   },
+  plugins: [],
 };

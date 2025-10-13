@@ -1,42 +1,102 @@
-'use client';
+"use client";
+
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { usePathname } from "next/navigation";
+import ThemeToggle from "@/components/ThemeToggle";
+
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/events", label: "Events" },
+  { href: "/legends", label: "Legends" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/stakeholders", label: "Stakeholders" },
+];
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 10);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
-    <nav className="fixed w-full z-50 bg-white/90 dark:bg-slate-900/80 backdrop-blur-md">
-      <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-        <Link href="/" className="font-sans text-xl font-bold">Best of the West</Link>
+    <motion.nav
+      initial={{ y: -60, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.6 }}
+      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+        scrolled
+          ? "bg-white/90 dark:bg-neutral-900/90 shadow-md backdrop-blur-lg"
+          : "bg-transparent"
+      }`}
+    >
+      <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-3">
+        <Link href="/" className="font-display text-xl text-primary">
+          Best of the West
+        </Link>
+
+        {/* Desktop Nav */}
         <div className="hidden md:flex gap-6 items-center">
-          <Link href="/events" className="hover:scale-105 transition">Events</Link>
-          <Link href="/legends" className="hover:scale-105 transition">Legends</Link>
-          <Link href="/gallery" className="hover:scale-105 transition">Gallery</Link>
-          <Link href="/stakeholders" className="hover:scale-105 transition">Stakeholders</Link>
-          <Link href="/about"className="rounded-lg px-3 py-2 bg-[#E03E36] text-white">About</Link>
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className={`font-medium transition-colors hover:text-primary ${
+                pathname === link.href ? "text-primary font-semibold" : ""
+              }`}
+            >
+              {link.label}
+            </Link>
+          ))}
+          <ThemeToggle />
         </div>
 
-        {/* Mobile hamburger */}
+        {/* Mobile Menu Button */}
         <button
-          className="md:hidden p-2 rounded focus:outline-none"
-          onClick={() => setOpen(!open)}
-          aria-label="Toggle menu"
+          className="md:hidden text-2xl"
+          onClick={() => setMenuOpen((p) => !p)}
+          aria-label="Toggle Menu"
         >
-          <div className={`w-6 h-0.5 bg-black mb-1 transition ${open ? "rotate-45 translate-y-1" : ""}`}></div>
-          <div className={`w-6 h-0.5 bg-black mb-1 transition ${open ? "opacity-0" : ""}`}></div>
-          <div className={`w-6 h-0.5 bg-black transition ${open ? "-rotate-45 -translate-y-1" : ""}`}></div>
+          {menuOpen ? "✖" : "☰"}
         </button>
       </div>
 
-      {open && (
-        <div className="md:hidden px-4 pb-4">
-          <Link href="/events"><a className="block py-2">Events</a></Link>
-          <Link href="/legends"><a className="block py-2">Legends</a></Link>
-          <Link href="/gallery"><a className="block py-2">Gallery</a></Link>
-          <Link href="/stakeholders"><a className="block py-2">Stakeholders</a></Link>
-          <Link href="/about"><a className="block py-2">About</a></Link>
-        </div>
-      )}
-    </nav>
+      {/* Mobile Menu */}
+      <AnimatePresence>
+        {menuOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            className="md:hidden bg-white dark:bg-neutral-900 px-6 py-4 border-t border-slate-200 dark:border-neutral-800"
+          >
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+                className={`block py-2 text-lg ${
+                  pathname === link.href
+                    ? "text-primary font-semibold"
+                    : "text-slate-700 dark:text-slate-300"
+                }`}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <div className="pt-3">
+              <ThemeToggle />
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.nav>
   );
 }
